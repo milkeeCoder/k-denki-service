@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>電気・空調工事　| 地域密着の電気工事サービス</title>
+    <meta name="description" content="住宅・店舗・オフィスの電気工事（証明・配線・分電盤・LED化）。小規模工事に迅速対応。">
+
+    <style>
+    :root{
+      --bg:#0b1020;      /* 背景(濃) */
+      --fg:#e7eaf0;      /* 文字(明) */
+      --muted:#9aa3b2;   /* 補助 */
+      --brand:#22c55e;   /* 訴求色 */
+      --accent:#38bdf8;  /* 強調 */
+      --card:#111827;    /* カード背景 */
+      --line:#1f2937;    /* 枠線 */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:System-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Noto Sans JP","Hiragino Kaku Gothic ProN","Meiryo",sans-serif;line-height:1.6}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1080px;margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;background:rgba(11,16,32,.85);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em}
+    .brand .dot{width:10px;height:10px;border-radius:999px;background:var(--brand)}
+    .menu{display:flex;gap:22px}
+    .menu a{color:var(--fg);opacity:.9}
+    .cta{display:flex;gap:10px;align-items:center}
+    .btn{display:inline-block;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:transparent}
+    .btn.primary{background:var(--brand);color:#062;border-color:transparent;font-weight:700}
+    .btn:hover{filter:brightness(1.05)}
+    .hero{padding:72px 0;border-bottom:1px solid var(--line);position:relative;isolation:isolate}
+    .hero:before{content:"";position:absolute;inset:-20% -10% auto -10%;height:60%;
+      background:radial-gradient(1100px 350px at 50% 0,rgba(56,189,248,.22),transparent 55%),
+                 radial-gradient(1100px 350px at 50% 0,rgba(34,197,94,.16),transparent 60%);
+      z-index:-1}
+    .hero .row{display:grid;grid-template-columns:1.3fr .7fr;gap:32px;align-items:center}
+    .hero h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 8px}
+    .lead{color:var(--muted);margin:0 0 16px}
+    .stack{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .chip{border:1px solid var(--line);color:var(--muted);font-size:12px;padding:6px 10px;border-radius:999px}
+    section{padding:56px 0;border-bottom:1px solid var(--line)}
+    h2{font-size:clamp(20px,3.4vw,28px);margin:0 0 12px}
+    .grid{display:grid;gap:18px}
+    .cols-3{grid-template-columns:repeat(3,1fr)}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+    .card h3{margin:0 0 6px;font-size:18px}
+    .kpi{display:flex;gap:12px;flex-wrap:wrap}
+    .kpi .k{background:#0b1220;border:1px solid var(--line);padding:10px 12px;border-radius:12px}
+    footer{padding:26px 0;color:var(--muted)}
+    .hamburger{display:none}
+    @media (max-width:900px){
+      .hero .row{grid-template-columns:1fr}
+      .menu{display:none}
+      .hamburger{display:block}
+      .cols-3{grid-template-columns:1fr}
+    }
+  </style>
+
+</head>
+<body>
+
+    <header>
+    <div class="container nav" role="navigation" aria-label="メイン">
+      <div class="brand"><span class="dot" aria-hidden="true"></span>◯◯電気工事</div>
+      <button class="hamburger btn" aria-expanded="false" aria-controls="menu">メニュー</button>
+      <nav id="menu" class="menu" aria-label="サイト">
+        <a href="#services">事業内容</a>
+        <a href="#works">施工事例</a>
+        <a href="#about">会社情報</a>
+        <a href="#contact">連絡先</a>
+      </nav>
+      <div class="cta">
+        <!-- TODO: 実番号に差替 -->
+        <a class="btn" href="tel:090-xxxx-xxxx" aria-label="電話 090-xxxx-xxxx">📞 090-xxxx-xxxx</a>
+        <!-- TODO: 実メールに差替 -->
+        <a class="btn primary" href="mailto:contact@brother-denki.jp">✉ メール相談</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container row">
+      <div>
+        <p class="lead" style="margin:0 0 6px;color:#9ee6ff">地域密着・小規模工事に迅速対応</p>
+        <h1>暮らしと店舗の<span style="color:var(--accent)">電気工事</span>を、ていねいに。</h1>
+        <p class="lead">照明・配線・分電盤・スイッチ交換・LED化など。明瞭見積で小さなご相談から。</p>
+        <div class="stack" aria-label="主な対応">
+          <span class="chip">住宅・店舗</span><span class="chip">照明/スイッチ</span>
+          <span class="chip">分電盤</span><span class="chip">配線</span><span class="chip">LED化</span>
+        </div>
+      </div>
+      <div class="card">
+        <strong>まずはお電話・メールでご相談</strong>
+        <p class="lead">現地確認とお見積は内容によりご案内します。</p>
+        <div class="kpi">
+          <div class="k">有資格者対応</div>
+          <div class="k">小規模工事歓迎</div>
+          <div class="k">地域密着</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2>事業内容</h2>
+      <p class="lead">小さな交換から室内配線の整理まで、まずはご相談ください。</p>
+      <div class="grid cols-3">
+        <article class="card"><h3>照明・スイッチ</h3><p>LED器具交換、スイッチ増設・位置変更など。</p></article>
+        <article class="card"><h3>分電盤・配線</h3><p>分電盤更新、回路整理、コンセント増設。</p></article>
+        <article class="card"><h3>店舗・オフィス</h3><p>改装に伴う照明計画・配線・動力設備。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <h2>施工事例（仮）</h2>
+      <p class="lead">写真掲載は許可取得後に順次公開予定です。</p>
+      <div class="grid cols-3">
+        <div class="card"><h3>事例A</h3><p>オフィス照明をLED化、消費電力を削減。</p></div>
+        <div class="card"><h3>事例B</h3><p>住宅の分電盤更新で安全性を向上。</p></div>
+        <div class="card"><h3>事例C</h3><p>店舗改装に伴う配線とスイッチゾーニング。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2>会社情報（仮）</h2>
+      <div class="grid" style="gap:10px">
+        <div class="card"><strong>事業者名</strong><br>◯◯電気工事 <!-- TODO: 屋号/氏名 --></div>
+        <div class="card"><strong>所在地</strong><br>◯◯県◯◯市◯◯1-2-3 <!-- TODO: 正式住所 --></div>
+        <div class="card"><strong>連絡先</strong><br><a href="tel:090-xxxx-xxxx">090-xxxx-xxxx</a> / <a href="mailto:contact@brother-denki.jp">contact@brother-denki.jp</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>連絡先</h2>
+      <p class="lead">フォームは後日。現時点は電話・メールで承ります。</p>
+      <div class="grid">
+        <div class="card"><strong>電話</strong><br><a href="tel:090-xxxx-xxxx">090-xxxx-xxxx</a>（9:00–18:00/平日）</div>
+        <div class="card"><strong>メール</strong><br><a href="mailto:contact@brother-denki.jp">contact@brother-denki.jp</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © <span id="y"></span> ◯◯電気工事
+      <!-- TODO: 後日：/privacy /disclaimer へのリンク -->
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+    const btn = document.querySelector('.hamburger');
+    const menu = document.getElementById('menu');
+    btn?.addEventListener('click', () => {
+      const open = menu.style.display === 'flex';
+      menu.style.display = open ? 'none' : 'flex';
+      btn.setAttribute('aria-expanded', String(!open));
+    });
+  </script>
+    
+</body>
+</html>
